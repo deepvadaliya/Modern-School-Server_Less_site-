@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern School</title>
+    <style>
+      /* Reset and base styles */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        height: 100%;
+        width: 100%;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #e0f7fa, #fce4ec);
+        color: #333;
+        overflow-x: hidden;
+      }
+
+      /* Navbar */
+      nav {
+        background: #6a1b9a;
+        padding: 20px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+      }
+
+      nav h2 {
+        color: #fff;
+        font-size: 28px;
+        font-weight: 600;
+      }
+
+      nav ul {
+        list-style: none;
+        display: flex;
+        gap: 25px;
+        flex-wrap: wrap;
+      }
+
+      nav ul li a {
+        color: #fff;
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 16px;
+        transition: color 0.3s ease;
+      }
+
+      nav ul li a:hover {
+        color: #ffd54f;
+      }
+
+      /* Hero Section */
+      .hero {
+        height: calc(100vh - 80px);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+        animation: fadeIn 1.2s ease-in-out;
+      }
+
+      .hero h1 {
+        font-size: 3.5rem;
+        color: #4a148c;
+        margin-bottom: 20px;
+        animation: popIn 1s ease;
+      }
+
+      .hero p {
+        font-size: 1.2rem;
+        color: #555;
+        max-width: 600px;
+        margin-bottom: 40px;
+      }
+
+      .button {
+        background-color: #6a1b9a;
+        color: #fff;
+        text-decoration: none;
+        padding: 15px 30px;
+        margin: 10px;
+        border-radius: 8px;
+        font-size: 18px;
+        font-weight: bold;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      .button:hover {
+        background-color: #ab47bc;
+        transform: scale(1.05);
+      }
+
+      /* Footer */
+      footer {
+        background: #6a1b9a;
+        color: #fff;
+        text-align: center;
+        padding: 20px;
+        font-size: 14px;
+      }
+
+      /* Animations */
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes popIn {
+        0% {
+          transform: scale(0.8);
+          opacity: 0;
+        }
+        100% {
+          transform: scale(1);
+          opacity: 1;
+        }
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .hero h1 {
+          font-size: 2.5rem;
+        }
+        nav {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+        nav ul {
+          flex-direction: column;
+          gap: 10px;
+          margin-top: 10px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <h2>Modern School</h2>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="add_student.html">Add Student</a></li>
+        <li><a href="fetch_all_students.html">View Students</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero">
+      <h1>Welcome to Modern School</h1>
+      <p>
+        Empowering students with knowledge, creativity, and values for a
+        brighter future.
+      </p>
+      <a href="add_student.html" class="button">Add Student</a>
+      <a href="fetch_all_students.html" class="button">View All Students</a>
+    </section>
+
+    <footer>&copy; 2025 Modern School. All rights reserved.</footer>
+  </body>
+</html>
